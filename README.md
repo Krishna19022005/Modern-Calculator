@@ -1,2 +1,9 @@
-# Modern-Calculator
-Developed a modern calculator application with an intuitive user interface using HTML, CSS, and JavaScript. Implemented real-time calculations, responsive design, and user-friendly interactions to enhance usability across devices.
+# 🧮 Modern Calculator
+
+A modern and responsive calculator web application that allows users to perform basic arithmetic operations such as addition, subtraction, multiplication, and division. The app provides real-time calculations with a clean and intuitive user interface, ensuring a smooth experience across devices.
+
+## 🚀 Technologies Used
+
+- HTML5  
+- CSS3  
+- JavaScript  
