@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body{
+            width: 100%;
+            background: cadetblue;
+        }
+        .wrapper{
+            width: 90%;
+            max-width: 360px;
+           
+            margin: auto;
+            margin-top: 70px;
+            background: rgb(46, 46, 46);
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 5px 5px 10px #0c0c0c, -5px -5px 10px #eeededa4;
+            display: flex;
+            flex-direction: column;
+        }
+        input{
+            pointer-events: none;
+            border: none;
+            text-align: end;
+            margin-top: 40px;
+            margin-bottom: 30px;
+            
+            font-size: 2.5rem;
+            padding: 20px 10px;
+            color: white;
+            background: rgb(45, 44, 44);
+            border-radius: 10px;
+           box-shadow: -8px -7px 12px rgba(255, 255, 255, 0.04), 5px 5px 12px rgba(0, 0, 0, 0.3);
+        }
+        .symbols{
+            display: grid;
+            grid-template-columns: repeat(4,minmax(0,1fr));
+            gap:20px;
+        }
+        button{
+            height: 60px;
+            width: 100%;
+            gap:20px;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            box-shadow: -8px -7px 12px rgba(255, 255, 255, 0.04), 5px 5px 12px rgba(0, 0, 0, 0.3);
+        }
+        button:active{
+            transform: scale(0.95);
+            box-shadow: -8px -7px 12px rgba(29, 28, 28, 0.04), 5px 5px 12px rgba(0, 0, 0, 0.3);
+        }
+        button:hover{
+            filter: brightness(1.2);
+            box-shadow: -8px -7px 12px rgba(29, 28, 28, 0.04), 5px 5px 12px rgba(0, 0, 0, 0.3);
+        }
+        button.active {
+            transform: scale(0.95);
+            box-shadow: inset -4px -4px 8px rgba(255,255,255,0.05),
+                        inset 4px 4px 8px rgba(0,0,0,0.5);
+        }
+        #ac{
+            background-color: rgb(232, 138, 6);
+        }
+        #de{
+            background-color: rgb(255, 51, 0);
+            color: white;
+        }
+        #equal{
+            grid-column-start: 3;
+            grid-column-end: 5;
+            width: 100%;
+            background-color:rgb(8, 231, 138) ;
+            color: black;
+        }
+        #equal:active{
+            transform: scale(0.95);
+            background-color: rgb(32, 188, 123);
+        }
+        .num{
+            color: rgb(8, 231, 138);
+            background: rgb(45, 44, 44);
+        }
+        .op{
+            color: white;
+            background-color: rgb(81, 79, 79);
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <!--For displaying Values-->
+        <input type="text" readonly>
+
+        <!--Calculation-->
+        <div class="symbols">
+            <button id="ac" class="del">AC</button>
+            <button id="de" class="del">DEL</button>
+            <button id="dot" class="op"><h2>.</h2></button>
+            <button id="divide" class="op">/</button>
+
+            <button id="seven" class="num">7</button>
+            <button id="eight" class="num">8</button>
+            <button id="nine" class="num">9</button>
+            <button id="multiply" class="op">*</button>
+
+            <button id="four" class="num">4</button>
+            <button id="five" class="num">5</button>
+            <button id="six" class="num">6</button>
+            <button id="minus" class="op">-</button>
+
+            <button id="one" class="num">1</button>
+            <button id="two" class="num">2</button>
+            <button id="three" class="num">3</button>
+            <button id="plus" class="op">+</button>
+
+            <button id="zero" class="num">0</button>
+            <button id="d-zero" class="num">00</button>
+            <button id="equal">=</button>
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
